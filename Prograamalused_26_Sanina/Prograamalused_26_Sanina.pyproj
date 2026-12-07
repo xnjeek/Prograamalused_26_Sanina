@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>d05134ed-3c72-42b7-877f-552700b96a09</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>teema_4.py</StartupFile>
+    <StartupFile>Töö_4_1.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -39,6 +39,9 @@
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="Too_3_1.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Töö_4_1.py">
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="valikud.py">
